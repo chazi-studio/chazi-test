@@ -1,0 +1,1579 @@
+{
+  "name": "Бетал и Наташа",
+  "tourArea": "339,94",
+  "pubNote": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2. GitHub по умолчанию",
+  "pubUpdatedAt": 1796533599397,
+  "pubHistory": [
+    {
+      "at": 1796533599397,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2. GitHub по умолчанию"
+    },
+    {
+      "at": 1796532404977,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2."
+    },
+    {
+      "at": 1796532249184,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment."
+    },
+    {
+      "at": 1796531610645,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат."
+    },
+    {
+      "at": 1796529672991,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment"
+    },
+    {
+      "at": 1796521554335,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев"
+    },
+    {
+      "at": 1796520465390,
+      "note": "Тестовое поле с корректировками"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "mx0ngp74qffg3",
+      "name": "1-1",
+      "label": "1",
+      "file": "images/s_mx0ngp74qffg3_1inqxpv.jpg",
+      "thumbnail": "thumbnails/s_mx0ngp74qffg3_h8gv2s_thumb.jpg",
+      "groupId": "mx0pouain2we0",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0gwdolf",
+      "name": "2-1",
+      "label": "1",
+      "file": "images/s_mx0vri0gwdolf_198whks.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0gwdolf_4qjolh_thumb.jpg",
+      "groupId": "mx0ndvhs6s995",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0g6zype",
+      "name": "2-2",
+      "label": "2",
+      "file": "images/s_mx0vri0g6zype_rb5s5o.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0g6zype_4fo991_thumb.jpg",
+      "groupId": "mx0ndvhs6s995",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0kezi05",
+      "name": "3-1",
+      "label": "1",
+      "file": "images/s_mx0vri0kezi05_1cooxt3.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0kezi05_12c0454_thumb.jpg",
+      "groupId": "mx0ndvhs18yfd",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0kwgwqb",
+      "name": "3-2",
+      "label": "2",
+      "file": "images/s_mx0vri0kwgwqb_po7qq.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0kwgwqb_ojz0qj_thumb.jpg",
+      "groupId": "mx0ndvhs18yfd",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0lkoqvz",
+      "name": "3-3",
+      "label": "3",
+      "file": "images/s_mx0vri0lkoqvz_1gdctrz.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0lkoqvz_fexu3k_thumb.jpg",
+      "groupId": "mx0ndvhs18yfd",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0kqr421",
+      "name": "3-4",
+      "label": "4",
+      "file": "images/s_mx0vri0kqr421_1fpmj3h.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0kqr421_diqtz2_thumb.jpg",
+      "groupId": "mx0ndvhs18yfd",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1weys3744c7",
+      "name": "4-1",
+      "label": "1",
+      "file": "images/s_mx1weys3744c7_10ypjji.jpg",
+      "thumbnail": "thumbnails/s_mx1weys3744c7_fnq4o7_thumb.jpg",
+      "groupId": "mx0ndvhsnj46s",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1weyh8ry2x0",
+      "name": "4-2",
+      "label": "2",
+      "file": "images/s_mx1weyh8ry2x0_1vk5liy.jpg",
+      "thumbnail": "thumbnails/s_mx1weyh8ry2x0_qymn3n_thumb.jpg",
+      "groupId": "mx0ndvhsnj46s",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1weympt9mkl",
+      "name": "4-3",
+      "label": "3",
+      "file": "images/s_mx1weympt9mkl_r73y07.jpg",
+      "thumbnail": "thumbnails/s_mx1weympt9mkl_1it2baw_thumb.jpg",
+      "groupId": "mx0ndvhsnj46s",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wp0n4py77s",
+      "name": "5-1",
+      "label": "1",
+      "file": "images/s_mx1wp0n4py77s_sse9ue.jpg",
+      "thumbnail": "thumbnails/s_mx1wp0n4py77s_1jmmen3_thumb.jpg",
+      "groupId": "mx0ndvhsqrm2y",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wp0lohwktm",
+      "name": "5-2",
+      "label": "2",
+      "file": "images/s_mx1wp0lohwktm_usy0bp.jpg",
+      "thumbnail": "thumbnails/s_mx1wp0lohwktm_kpv0au_thumb.jpg",
+      "groupId": "mx0ndvhsqrm2y",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wp0lnyjnhc",
+      "name": "5-3",
+      "label": "3",
+      "file": "images/s_mx1wp0lnyjnhc_1cn3bjq.jpg",
+      "thumbnail": "thumbnails/s_mx1wp0lnyjnhc_xc3gqn_thumb.jpg",
+      "groupId": "mx0ndvhsqrm2y",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wri59pirbe",
+      "name": "6-1",
+      "label": "1",
+      "file": "images/s_mx1wri59pirbe_3v647m.jpg",
+      "thumbnail": "thumbnails/s_mx1wri59pirbe_77pf6j_thumb.jpg",
+      "groupId": "mx0ndvhsqrff0",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wrifh82a94",
+      "name": "6-2",
+      "label": "2",
+      "file": "images/s_mx1wrifh82a94_1e8ac5l.jpg",
+      "thumbnail": "thumbnails/s_mx1wrifh82a94_1ggbuwa_thumb.jpg",
+      "groupId": "mx0ndvhsqrff0",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wriatg58ev",
+      "name": "6-3",
+      "label": "3",
+      "file": "images/s_mx1wriatg58ev_1kv3i20.jpg",
+      "thumbnail": "thumbnails/s_mx1wriatg58ev_1cqpvld_thumb.jpg",
+      "groupId": "mx0ndvhsqrff0",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wt87xfo2ft",
+      "name": "7-1",
+      "label": "1",
+      "file": "images/s_mx1wt87xfo2ft_ncn8ex.jpg",
+      "thumbnail": "thumbnails/s_mx1wt87xfo2ft_1fvchx6_thumb.jpg",
+      "groupId": "mx0ndvhs02r76",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0rwz3z3",
+      "name": "8-1",
+      "label": "1",
+      "file": "images/s_mx0vri0rwz3z3_195tod6.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0rwz3z3_9b36xf_thumb.jpg",
+      "groupId": "mx0ndvhsbzyez",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vri0qagwet",
+      "name": "8-2",
+      "label": "2",
+      "file": "images/s_mx0vri0qagwet_u9rmzv.jpg",
+      "thumbnail": "thumbnails/s_mx0vri0qagwet_e8a0vw_thumb.jpg",
+      "groupId": "mx0ndvhsbzyez",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wtpmo3zdno",
+      "name": "9-1",
+      "label": "1",
+      "file": "images/s_mx1wtpmo3zdno_7i1jkb.jpg",
+      "thumbnail": "thumbnails/s_mx1wtpmo3zdno_1rjhvrw_thumb.jpg",
+      "groupId": "mx0ndvhsmmyat",
+      "viewpoints": []
+    },
+    {
+      "id": "mx1wtpswj9ctj",
+      "name": "9-2",
+      "label": "2",
+      "file": "images/s_mx1wtpswj9ctj_bvoyp3.jpg",
+      "thumbnail": "thumbnails/s_mx1wtpswj9ctj_125vj3s_thumb.jpg",
+      "groupId": "mx0ndvhsmmyat",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3beigvfom03",
+      "name": "10-1",
+      "label": "1",
+      "file": "images/s_mx3beigvfom03_v2ridh.jpg",
+      "thumbnail": "thumbnails/s_mx3beigvfom03_nsle1y_thumb.jpg",
+      "groupId": "mx0nspf9dibag",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3beik9l1scz",
+      "name": "10-2",
+      "label": "2",
+      "file": "images/s_mx3beik9l1scz_m3d2sw.jpg",
+      "thumbnail": "thumbnails/s_mx3beik9l1scz_jek98p_thumb.jpg",
+      "groupId": "mx0nspf9dibag",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3beinp1dxd6",
+      "name": "10-3",
+      "label": "3",
+      "file": "images/s_mx3beinp1dxd6_13nf2an.jpg",
+      "thumbnail": "thumbnails/s_mx3beinp1dxd6_cpttc0_thumb.jpg",
+      "groupId": "mx0nspf9dibag",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bes8o7ze4h",
+      "name": "11-1",
+      "label": "1",
+      "file": "images/s_mx3bes8o7ze4h_17ffuk6.jpg",
+      "thumbnail": "thumbnails/s_mx3bes8o7ze4h_1rzic3j_thumb.jpg",
+      "groupId": "mx0ny9wm91k10",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bescunzy8h",
+      "name": "11-2",
+      "label": "2",
+      "file": "images/s_mx3bescunzy8h_1traqe9.jpg",
+      "thumbnail": "thumbnails/s_mx3bescunzy8h_19v9b02_thumb.jpg",
+      "groupId": "mx0ny9wm91k10",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3besgurn5gw",
+      "name": "11-3",
+      "label": "3",
+      "file": "images/s_mx3besgurn5gw_9kbip7.jpg",
+      "thumbnail": "thumbnails/s_mx3besgurn5gw_1x5h64c_thumb.jpg",
+      "groupId": "mx0ny9wm91k10",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bf86vm6ljo",
+      "name": "12-1",
+      "label": "1",
+      "file": "images/s_mx3bf86vm6ljo_1wxfi0d.jpg",
+      "thumbnail": "thumbnails/s_mx3bf86vm6ljo_c4jfge_thumb.jpg",
+      "groupId": "mx0ny9ou46wjq",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bf9atvyqyr",
+      "name": "12-2",
+      "label": "2",
+      "file": "images/s_mx3bf9atvyqyr_eg2ge2.jpg",
+      "thumbnail": "thumbnails/s_mx3bf9atvyqyr_1mvxuwj_thumb.jpg",
+      "groupId": "mx0ny9ou46wjq",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bf9gtiojwv",
+      "name": "12-3",
+      "label": "3",
+      "file": "images/s_mx3bf9gtiojwv_ci4vx.jpg",
+      "thumbnail": "thumbnails/s_mx3bf9gtiojwv_1dsbmha_thumb.jpg",
+      "groupId": "mx0ny9ou46wjq",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bfimk6oy9b",
+      "name": "13-1",
+      "label": "1",
+      "file": "images/s_mx3bfimk6oy9b_lht99d.jpg",
+      "thumbnail": "thumbnails/s_mx3bfimk6oy9b_16gzmk2_thumb.jpg",
+      "groupId": "mx0ojv5of0j8z",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bfirrw1zmb",
+      "name": "13-2",
+      "label": "2",
+      "file": "images/s_mx3bfirrw1zmb_147kfbm.jpg",
+      "thumbnail": "thumbnails/s_mx3bfirrw1zmb_1tennbv_thumb.jpg",
+      "groupId": "mx0ojv5of0j8z",
+      "viewpoints": []
+    },
+    {
+      "id": "mx3bfiyhlp7ue",
+      "name": "13-3",
+      "label": "3",
+      "file": "images/s_mx3bfiyhlp7ue_1md6p9.jpg",
+      "thumbnail": "thumbnails/s_mx3bfiyhlp7ue_su93y6_thumb.jpg",
+      "groupId": "mx0ojv5of0j8z",
+      "viewpoints": []
+    },
+    {
+      "id": "mx0vtp5om1z9x",
+      "name": "16-1",
+      "label": "1",
+      "file": "images/s_mx0vtp5om1z9x_4vdumu.jpg",
+      "thumbnail": "thumbnails/s_mx0vtp5om1z9x_lwd3mn_thumb.jpg",
+      "groupId": "mx0vtoh6rf9zr",
+      "viewpoints": []
+    }
+  ],
+  "groups": [
+    {
+      "id": "mx0pouain2we0",
+      "name": "1. Прихожая",
+      "code": "1",
+      "rawName": "Прихожая",
+      "area": "14,79",
+      "sceneIds": [
+        "mx0ngp74qffg3"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx0ngt318rs2u",
+          "name": "1. Прихожая - Ракурс 1",
+          "file": "viewpoints/g_mx0pouain2we0/v_mx0ngt318rs2u_hp6uku.jpg",
+          "thumbnail": "viewpoints/g_mx0pouain2we0/v_mx0ngt318rs2u_hp6uku.jpg",
+          "w": 2727,
+          "h": 2800
+        },
+        {
+          "id": "mx0ngt53zqo0n",
+          "name": "1. Прихожая - Ракурс 2",
+          "file": "viewpoints/g_mx0pouain2we0/v_mx0ngt53zqo0n_fldhlk.jpg",
+          "thumbnail": "viewpoints/g_mx0pouain2we0/v_mx0ngt53zqo0n_fldhlk.jpg",
+          "w": 2667,
+          "h": 2800
+        },
+        {
+          "id": "mx0ngt6i27frh",
+          "name": "1. Прихожая - Ракурс 3",
+          "file": "viewpoints/g_mx0pouain2we0/v_mx0ngt6i27frh_ix52mh.jpg",
+          "thumbnail": "viewpoints/g_mx0pouain2we0/v_mx0ngt6i27frh_ix52mh.jpg",
+          "w": 2800,
+          "h": 1825
+        },
+        {
+          "id": "mx0ngt88p4wwe",
+          "name": "1. Прихожая - Ракурс 4",
+          "file": "viewpoints/g_mx0pouain2we0/v_mx0ngt88p4wwe_1hurjqr.jpg",
+          "thumbnail": "viewpoints/g_mx0pouain2we0/v_mx0ngt88p4wwe_1hurjqr.jpg",
+          "w": 2262,
+          "h": 2800
+        },
+        {
+          "id": "mx0ngt9is2au2",
+          "name": "1. Прихожая - Ракурс 5",
+          "file": "viewpoints/g_mx0pouain2we0/v_mx0ngt9is2au2_w9ib7m.jpg",
+          "thumbnail": "viewpoints/g_mx0pouain2we0/v_mx0ngt9is2au2_w9ib7m.jpg",
+          "w": 2800,
+          "h": 1825
+        },
+        {
+          "id": "mx0ngtaya3gwq",
+          "name": "1. Прихожая - Ракурс 6",
+          "file": "viewpoints/g_mx0pouain2we0/v_mx0ngtaya3gwq_1y9pt2y.jpg",
+          "thumbnail": "viewpoints/g_mx0pouain2we0/v_mx0ngtaya3gwq_1y9pt2y.jpg",
+          "w": 2292,
+          "h": 2800
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhs6s995",
+      "name": "2. Санузел №1",
+      "code": "2",
+      "rawName": "Санузел №1",
+      "area": "5,80",
+      "sceneIds": [
+        "mx0vri0gwdolf",
+        "mx0vri0g6zype"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx0vri0hirlcs",
+          "name": "2. Санузел №1 - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0hirlcs_z85eh9.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0hirlcs_z85eh9.jpg",
+          "w": 3071,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0hbdy7t",
+          "name": "2. Санузел №1 - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0hbdy7t_kkghhl.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0hbdy7t_kkghhl.jpg",
+          "w": 2595,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0ham9ih",
+          "name": "2. Санузел №1 - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0ham9ih_15fmsfa.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0ham9ih_15fmsfa.jpg",
+          "w": 2273,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0heqgjv",
+          "name": "2. Санузел №1 - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0heqgjv_1dv7705.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0heqgjv_1dv7705.jpg",
+          "w": 3071,
+          "h": 3056
+        },
+        {
+          "id": "mx0vri0it8tjx",
+          "name": "2. Санузел №1 - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0it8tjx_1t4us29.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0it8tjx_1t4us29.jpg",
+          "w": 2724,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0inf2xk",
+          "name": "2. Санузел №1 - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0inf2xk_8kngri.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0inf2xk_8kngri.jpg",
+          "w": 2724,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0i1zbix",
+          "name": "2. Санузел №1 - Ракурс 7",
+          "file": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0i1zbix_6sk51.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs6s995/v_mx0vri0i1zbix_6sk51.jpg",
+          "w": 2670,
+          "h": 3071
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhs18yfd",
+      "name": "3. Постирочная",
+      "code": "3",
+      "rawName": "Постирочная",
+      "area": "6,14",
+      "sceneIds": [
+        "mx0vri0kezi05",
+        "mx0vri0kwgwqb",
+        "mx0vri0lkoqvz",
+        "mx0vri0kqr421"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx0vri0lwrz2j",
+          "name": "3. Постирочная - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0lwrz2j_c9qxty.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0lwrz2j_c9qxty.jpg",
+          "w": 3071,
+          "h": 3451
+        },
+        {
+          "id": "mx0vri0lxxrpl",
+          "name": "3. Постирочная - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0lxxrpl_h6mwti.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0lxxrpl_h6mwti.jpg",
+          "w": 3071,
+          "h": 3451
+        },
+        {
+          "id": "mx0vri0l1owjn",
+          "name": "3. Постирочная - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0l1owjn_1qxne9w.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0l1owjn_1qxne9w.jpg",
+          "w": 2257,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0me1xng",
+          "name": "3. Постирочная - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0me1xng_1icol8l.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0me1xng_1icol8l.jpg",
+          "w": 2257,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0m8vp2r",
+          "name": "3. Постирочная - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0m8vp2r_19sz3i2.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0m8vp2r_19sz3i2.jpg",
+          "w": 3071,
+          "h": 3071
+        },
+        {
+          "id": "mx0vri0myc5yv",
+          "name": "3. Постирочная - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0myc5yv_oiv2mj.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs18yfd/v_mx0vri0myc5yv_oiv2mj.jpg",
+          "w": 3071,
+          "h": 2700
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhsnj46s",
+      "name": "4. Гостиная",
+      "code": "4",
+      "rawName": "Гостиная",
+      "area": "60,28",
+      "sceneIds": [
+        "mx1weys3744c7",
+        "mx1weyh8ry2x0",
+        "mx1weympt9mkl"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx1wpyrek9ztb",
+          "name": "4. Гостиная - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyrek9ztb_9mus9a.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyrek9ztb_9mus9a.jpg",
+          "w": 2654,
+          "h": 2800
+        },
+        {
+          "id": "mx1wpysukhmqk",
+          "name": "4. Гостиная - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpysukhmqk_19ykexu.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpysukhmqk_19ykexu.jpg",
+          "w": 2800,
+          "h": 1641
+        },
+        {
+          "id": "mx1wpyue26vtx",
+          "name": "4. Гостиная - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyue26vtx_1m2etnf.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyue26vtx_1m2etnf.jpg",
+          "w": 2800,
+          "h": 1575
+        },
+        {
+          "id": "mx1wpyw9cq6ka",
+          "name": "4. Гостиная - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyw9cq6ka_1capaed.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyw9cq6ka_1capaed.jpg",
+          "w": 2800,
+          "h": 2209
+        },
+        {
+          "id": "mx1wpyylmfgiu",
+          "name": "4. Гостиная - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyylmfgiu_130dsdp.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpyylmfgiu_130dsdp.jpg",
+          "w": 2800,
+          "h": 2217
+        },
+        {
+          "id": "mx1wpz0tnpiow",
+          "name": "4. Гостиная - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz0tnpiow_azmtvz.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz0tnpiow_azmtvz.jpg",
+          "w": 2800,
+          "h": 2109
+        },
+        {
+          "id": "mx1wpz2s0latk",
+          "name": "4. Гостиная - Ракурс 7",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz2s0latk_1qfnqgm.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz2s0latk_1qfnqgm.jpg",
+          "w": 2800,
+          "h": 1951
+        },
+        {
+          "id": "mx1wpz59z2ys6",
+          "name": "4. Гостиная - Ракурс 8",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz59z2ys6_g1xmyl.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz59z2ys6_g1xmyl.jpg",
+          "w": 2800,
+          "h": 2647
+        },
+        {
+          "id": "mx1wpz8ora755",
+          "name": "4. Гостиная - Ракурс 9",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz8ora755_3k7a64.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpz8ora755_3k7a64.jpg",
+          "w": 2800,
+          "h": 2632
+        },
+        {
+          "id": "mx1wpzbathdaf",
+          "name": "4. Гостиная - Ракурс 10",
+          "file": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpzbathdaf_dsojuh.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsnj46s/v_mx1wpzbathdaf_dsojuh.jpg",
+          "w": 2800,
+          "h": 2287
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhsqrm2y",
+      "name": "5. Кухня",
+      "code": "5",
+      "rawName": "Кухня",
+      "area": "42,43",
+      "sceneIds": [
+        "mx1wp0n4py77s",
+        "mx1wp0lohwktm",
+        "mx1wp0lnyjnhc"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx1wqe4qlqx8j",
+          "name": "5. Кухня - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqe4qlqx8j_mmh1lq.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqe4qlqx8j_mmh1lq.jpg",
+          "w": 2800,
+          "h": 1818
+        },
+        {
+          "id": "mx1wqe7yqiy02",
+          "name": "5. Кухня - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqe7yqiy02_4m76zq.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqe7yqiy02_4m76zq.jpg",
+          "w": 2800,
+          "h": 2418
+        },
+        {
+          "id": "mx1wqeafi2iym",
+          "name": "5. Кухня - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeafi2iym_1lqwmjr.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeafi2iym_1lqwmjr.jpg",
+          "w": 2800,
+          "h": 2483
+        },
+        {
+          "id": "mx1wqecbj1qkp",
+          "name": "5. Кухня - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqecbj1qkp_mo4g65.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqecbj1qkp_mo4g65.jpg",
+          "w": 2410,
+          "h": 2287
+        },
+        {
+          "id": "mx1wqefdsimz0",
+          "name": "5. Кухня - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqefdsimz0_4kd35r.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqefdsimz0_4kd35r.jpg",
+          "w": 2800,
+          "h": 2669
+        },
+        {
+          "id": "mx1wqeigd82rw",
+          "name": "5. Кухня - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeigd82rw_83war6.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeigd82rw_83war6.jpg",
+          "w": 2800,
+          "h": 2268
+        },
+        {
+          "id": "mx1wqeksiyxqa",
+          "name": "5. Кухня - Ракурс 7",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeksiyxqa_5pw9ag.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeksiyxqa_5pw9ag.jpg",
+          "w": 2556,
+          "h": 2800
+        },
+        {
+          "id": "mx1wqemojclni",
+          "name": "5. Кухня - Ракурс 8",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqemojclni_1jnyxff.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqemojclni_1jnyxff.jpg",
+          "w": 2800,
+          "h": 1926
+        },
+        {
+          "id": "mx1wqeo7ogchr",
+          "name": "5. Кухня - Ракурс 9",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeo7ogchr_1q719pp.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeo7ogchr_1q719pp.jpg",
+          "w": 2800,
+          "h": 1885
+        },
+        {
+          "id": "mx1wqeqh0xsn0",
+          "name": "5. Кухня - Ракурс 10",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeqh0xsn0_sya5kf.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeqh0xsn0_sya5kf.jpg",
+          "w": 2800,
+          "h": 2408
+        },
+        {
+          "id": "mx1wqes46tsl7",
+          "name": "5. Кухня - Ракурс 11",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqes46tsl7_dvxf4e.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqes46tsl7_dvxf4e.jpg",
+          "w": 2800,
+          "h": 1867
+        },
+        {
+          "id": "mx1wqeu1hcvkv",
+          "name": "5. Кухня - Ракурс 12",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeu1hcvkv_qoxwev.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqeu1hcvkv_qoxwev.jpg",
+          "w": 2040,
+          "h": 2800
+        },
+        {
+          "id": "mx1wqewl7dw5r",
+          "name": "5. Кухня - Ракурс 13",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqewl7dw5r_1jt734i.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqewl7dw5r_1jt734i.jpg",
+          "w": 2782,
+          "h": 2755
+        },
+        {
+          "id": "mx1wqexxl9955",
+          "name": "5. Кухня - Ракурс 14",
+          "file": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqexxl9955_1rz4g6r.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrm2y/v_mx1wqexxl9955_1rz4g6r.jpg",
+          "w": 2800,
+          "h": 1928
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhsqrff0",
+      "name": "6. Коридор",
+      "code": "6",
+      "rawName": "Коридор",
+      "area": "26,55",
+      "sceneIds": [
+        "mx1wri59pirbe",
+        "mx1wrifh82a94",
+        "mx1wriatg58ev"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx1wrn9zwd00g",
+          "name": "6. Коридор - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrn9zwd00g_41idho.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrn9zwd00g_41idho.jpg",
+          "w": 2107,
+          "h": 2800
+        },
+        {
+          "id": "mx1wrnddew5qv",
+          "name": "6. Коридор - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrnddew5qv_1g0ww4e.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrnddew5qv_1g0ww4e.jpg",
+          "w": 2107,
+          "h": 2800
+        },
+        {
+          "id": "mx1wrnf65ire9",
+          "name": "6. Коридор - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrnf65ire9_1wd912s.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrnf65ire9_1wd912s.jpg",
+          "w": 1633,
+          "h": 2648
+        },
+        {
+          "id": "mx1wrngzc93ps",
+          "name": "6. Коридор - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrngzc93ps_1bjoki3.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrngzc93ps_1bjoki3.jpg",
+          "w": 2035,
+          "h": 2800
+        },
+        {
+          "id": "mx1wrnivcvz58",
+          "name": "6. Коридор - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrnivcvz58_1hamzlk.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsqrff0/v_mx1wrnivcvz58_1hamzlk.jpg",
+          "w": 2800,
+          "h": 2033
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhs02r76",
+      "name": "7. Кабинет",
+      "code": "7",
+      "rawName": "Кабинет",
+      "area": "17,53",
+      "sceneIds": [
+        "mx1wt87xfo2ft"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx1wtcjoel07x",
+          "name": "7. Кабинет - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtcjoel07x_1aiegae.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtcjoel07x_1aiegae.jpg",
+          "w": 2351,
+          "h": 2800
+        },
+        {
+          "id": "mx1wtd91g1iqv",
+          "name": "7. Кабинет - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtd91g1iqv_f8jbry.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtd91g1iqv_f8jbry.jpg",
+          "w": 2240,
+          "h": 2800
+        },
+        {
+          "id": "mx1wtdb74ztja",
+          "name": "7. Кабинет - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdb74ztja_1sceuzi.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdb74ztja_1sceuzi.jpg",
+          "w": 2800,
+          "h": 2242
+        },
+        {
+          "id": "mx1wtdeyxhqyf",
+          "name": "7. Кабинет - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdeyxhqyf_1ssu1n9.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdeyxhqyf_1ssu1n9.jpg",
+          "w": 3071,
+          "h": 2879
+        },
+        {
+          "id": "mx1wtdizdek2v",
+          "name": "7. Кабинет - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdizdek2v_1a8n73v.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdizdek2v_1a8n73v.jpg",
+          "w": 3071,
+          "h": 2879
+        },
+        {
+          "id": "mx1wtdlrpr0k1",
+          "name": "7. Кабинет - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdlrpr0k1_fjmx9k.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdlrpr0k1_fjmx9k.jpg",
+          "w": 2800,
+          "h": 2789
+        },
+        {
+          "id": "mx1wtdo2ma8pc",
+          "name": "7. Кабинет - Ракурс 7",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdo2ma8pc_1l13kma.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdo2ma8pc_1l13kma.jpg",
+          "w": 2800,
+          "h": 2433
+        },
+        {
+          "id": "mx1wtdrd61umu",
+          "name": "7. Кабинет - Ракурс 8",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdrd61umu_1v0nhh5.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdrd61umu_1v0nhh5.jpg",
+          "w": 2731,
+          "h": 2800
+        },
+        {
+          "id": "mx1wtdu7p5ti2",
+          "name": "7. Кабинет - Ракурс 9",
+          "file": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdu7p5ti2_1iq8u22.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhs02r76/v_mx1wtdu7p5ti2_1iq8u22.jpg",
+          "w": 2410,
+          "h": 2800
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhsbzyez",
+      "name": "8. Спальня №1",
+      "code": "8",
+      "rawName": "Спальня №1",
+      "area": "29,73",
+      "sceneIds": [
+        "mx0vri0rwz3z3",
+        "mx0vri0qagwet"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx0vri0r6d5q2",
+          "name": "8. Спальня №1 - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0r6d5q2_1vt5gv7.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0r6d5q2_1vt5gv7.jpg",
+          "w": 3000,
+          "h": 2422
+        },
+        {
+          "id": "mx0vri0ro96rg",
+          "name": "8. Спальня №1 - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0ro96rg_1lfzs8t.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0ro96rg_1lfzs8t.jpg",
+          "w": 3000,
+          "h": 2610
+        },
+        {
+          "id": "mx0vri0rhz41p",
+          "name": "8. Спальня №1 - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0rhz41p_1aa88el.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0rhz41p_1aa88el.jpg",
+          "w": 3000,
+          "h": 1645
+        },
+        {
+          "id": "mx0vri0sbg3do",
+          "name": "8. Спальня №1 - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0sbg3do_ud5o58.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0sbg3do_ud5o58.jpg",
+          "w": 3000,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0s1uadi",
+          "name": "8. Спальня №1 - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0s1uadi_12czgw8.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0s1uadi_12czgw8.jpg",
+          "w": 2483,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0ttwpd5",
+          "name": "8. Спальня №1 - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0ttwpd5_vxdpsj.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0ttwpd5_vxdpsj.jpg",
+          "w": 2483,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0tsryoi",
+          "name": "8. Спальня №1 - Ракурс 7",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0tsryoi_1ad4rtj.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0tsryoi_1ad4rtj.jpg",
+          "w": 2722,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0tctojw",
+          "name": "8. Спальня №1 - Ракурс 8",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0tctojw_1kcf59s.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0tctojw_1kcf59s.jpg",
+          "w": 3000,
+          "h": 2916
+        },
+        {
+          "id": "mx0vri0uvet8s",
+          "name": "8. Спальня №1 - Ракурс 9",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0uvet8s_oj78ge.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0uvet8s_oj78ge.jpg",
+          "w": 3000,
+          "h": 2422
+        },
+        {
+          "id": "mx0vri0uliofs",
+          "name": "8. Спальня №1 - Ракурс 10",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0uliofs_ccperd.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0uliofs_ccperd.jpg",
+          "w": 2907,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0u9h0th",
+          "name": "8. Спальня №1 - Ракурс 11",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0u9h0th_1owho7p.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0u9h0th_1owho7p.jpg",
+          "w": 2722,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0ux14a0",
+          "name": "8. Спальня №1 - Ракурс 12",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0ux14a0_1lxizk5.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0ux14a0_1lxizk5.jpg",
+          "w": 2683,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0vnskgo",
+          "name": "8. Спальня №1 - Ракурс 13",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0vnskgo_atveg1.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0vnskgo_atveg1.jpg",
+          "w": 2438,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0vuvcas",
+          "name": "8. Спальня №1 - Ракурс 14",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0vuvcas_oxa066.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0vuvcas_oxa066.jpg",
+          "w": 2568,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0viugkb",
+          "name": "8. Спальня №1 - Ракурс 15",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0viugkb_30a7rb.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0viugkb_30a7rb.jpg",
+          "w": 2568,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0w4i42n",
+          "name": "8. Спальня №1 - Ракурс 16",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0w4i42n_1we5dv8.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0w4i42n_1we5dv8.jpg",
+          "w": 2441,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0xs6hu0",
+          "name": "8. Спальня №1 - Ракурс 17",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0xs6hu0_1a0ynte.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0xs6hu0_1a0ynte.jpg",
+          "w": 2441,
+          "h": 3000
+        },
+        {
+          "id": "mx0vri0z8gkf5",
+          "name": "8. Спальня №1 - Ракурс 18",
+          "file": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0z8gkf5_zill1q.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsbzyez/v_mx0vri0z8gkf5_zill1q.jpg",
+          "w": 2303,
+          "h": 3000
+        }
+      ]
+    },
+    {
+      "id": "mx0ndvhsmmyat",
+      "name": "9. Гардеробная",
+      "code": "9",
+      "rawName": "Гардеробная",
+      "area": "17,20",
+      "sceneIds": [
+        "mx1wtpmo3zdno",
+        "mx1wtpswj9ctj"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx1wttg36n6n6",
+          "name": "9. Гардеробная - Ракурс 1",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wttg36n6n6_1rwds9a.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wttg36n6n6_1rwds9a.jpg",
+          "w": 2349,
+          "h": 3000
+        },
+        {
+          "id": "mx1wttinp776p",
+          "name": "9. Гардеробная - Ракурс 2",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wttinp776p_1pqkfd.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wttinp776p_1pqkfd.jpg",
+          "w": 2736,
+          "h": 2928
+        },
+        {
+          "id": "mx1wttli44od0",
+          "name": "9. Гардеробная - Ракурс 3",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wttli44od0_1yj7m3t.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wttli44od0_1yj7m3t.jpg",
+          "w": 3000,
+          "h": 2306
+        },
+        {
+          "id": "mx1wtua0wc858",
+          "name": "9. Гардеробная - Ракурс 4",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtua0wc858_8sm91d.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtua0wc858_8sm91d.jpg",
+          "w": 2820,
+          "h": 2050
+        },
+        {
+          "id": "mx1wtucb5ueob",
+          "name": "9. Гардеробная - Ракурс 5",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtucb5ueob_vq2vjx.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtucb5ueob_vq2vjx.jpg",
+          "w": 1996,
+          "h": 3000
+        },
+        {
+          "id": "mx1wtufk9gp4p",
+          "name": "9. Гардеробная - Ракурс 6",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtufk9gp4p_mc7rr3.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtufk9gp4p_mc7rr3.jpg",
+          "w": 3000,
+          "h": 3000
+        },
+        {
+          "id": "mx1wtuhr7wz2f",
+          "name": "9. Гардеробная - Ракурс 7",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtuhr7wz2f_1bcit0j.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtuhr7wz2f_1bcit0j.jpg",
+          "w": 2245,
+          "h": 3000
+        },
+        {
+          "id": "mx1wtuk9ouhlg",
+          "name": "9. Гардеробная - Ракурс 8",
+          "file": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtuk9ouhlg_a8lbt6.jpg",
+          "thumbnail": "viewpoints/g_mx0ndvhsmmyat/v_mx1wtuk9ouhlg_a8lbt6.jpg",
+          "w": 2303,
+          "h": 3000
+        }
+      ]
+    },
+    {
+      "id": "mx0nspf9dibag",
+      "name": "10. Санузел №2",
+      "code": "10",
+      "rawName": "Санузел №2",
+      "area": "11,65",
+      "sceneIds": [
+        "mx3beigvfom03",
+        "mx3beik9l1scz",
+        "mx3beinp1dxd6"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx3bel627f1oa",
+          "name": "10. Санузел №2 - Ракурс 1",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3bel627f1oa_5x0it8.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3bel627f1oa_5x0it8.jpg",
+          "w": 3000,
+          "h": 1965
+        },
+        {
+          "id": "mx3bel853igka",
+          "name": "10. Санузел №2 - Ракурс 2",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3bel853igka_8axkxy.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3bel853igka_8axkxy.jpg",
+          "w": 3000,
+          "h": 2942
+        },
+        {
+          "id": "mx3bel9kp2lf2",
+          "name": "10. Санузел №2 - Ракурс 3",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3bel9kp2lf2_1mbc07o.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3bel9kp2lf2_1mbc07o.jpg",
+          "w": 2838,
+          "h": 1965
+        },
+        {
+          "id": "mx3belc2n0vue",
+          "name": "10. Санузел №2 - Ракурс 4",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3belc2n0vue_1rw37us.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3belc2n0vue_1rw37us.jpg",
+          "w": 2659,
+          "h": 2920
+        },
+        {
+          "id": "mx3beleifte5k",
+          "name": "10. Санузел №2 - Ракурс 5",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3beleifte5k_236wg0.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3beleifte5k_236wg0.jpg",
+          "w": 2845,
+          "h": 3000
+        },
+        {
+          "id": "mx3belhe0pn5n",
+          "name": "10. Санузел №2 - Ракурс 6",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3belhe0pn5n_dwsl6o.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3belhe0pn5n_dwsl6o.jpg",
+          "w": 3000,
+          "h": 2631
+        },
+        {
+          "id": "mx3belk6q64rw",
+          "name": "10. Санузел №2 - Ракурс 7",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3belk6q64rw_1stdfom.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3belk6q64rw_1stdfom.jpg",
+          "w": 3000,
+          "h": 3000
+        },
+        {
+          "id": "mx3beln4ioffy",
+          "name": "10. Санузел №2 - Ракурс 8",
+          "file": "viewpoints/g_mx0nspf9dibag/v_mx3beln4ioffy_1fc0w75.jpg",
+          "thumbnail": "viewpoints/g_mx0nspf9dibag/v_mx3beln4ioffy_1fc0w75.jpg",
+          "w": 2913,
+          "h": 3000
+        }
+      ]
+    },
+    {
+      "id": "mx0ny9wm91k10",
+      "name": "11. Спальня №2",
+      "code": "11",
+      "rawName": "Спальня №2",
+      "area": "29,88",
+      "sceneIds": [
+        "mx3bes8o7ze4h",
+        "mx3bescunzy8h",
+        "mx3besgurn5gw"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx3bevx168lqk",
+          "name": "11. Спальня №2 - Ракурс 1",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bevx168lqk_eojy3s.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bevx168lqk_eojy3s.jpg",
+          "w": 3071,
+          "h": 2588
+        },
+        {
+          "id": "mx3bew0nswkr9",
+          "name": "11. Спальня №2 - Ракурс 2",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bew0nswkr9_1vifumv.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bew0nswkr9_1vifumv.jpg",
+          "w": 3071,
+          "h": 3071
+        },
+        {
+          "id": "mx3bew7summjs",
+          "name": "11. Спальня №2 - Ракурс 3",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bew7summjs_1bgh3vx.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bew7summjs_1bgh3vx.jpg",
+          "w": 3071,
+          "h": 2799
+        },
+        {
+          "id": "mx3bewcksvelh",
+          "name": "11. Спальня №2 - Ракурс 4",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewcksvelh_1rm1kux.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewcksvelh_1rm1kux.jpg",
+          "w": 2509,
+          "h": 3071
+        },
+        {
+          "id": "mx3bewf52ttf8",
+          "name": "11. Спальня №2 - Ракурс 5",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewf52ttf8_1if5cvt.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewf52ttf8_1if5cvt.jpg",
+          "w": 2875,
+          "h": 3071
+        },
+        {
+          "id": "mx3bewh194s2p",
+          "name": "11. Спальня №2 - Ракурс 6",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewh194s2p_13eif3b.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewh194s2p_13eif3b.jpg",
+          "w": 3071,
+          "h": 2416
+        },
+        {
+          "id": "mx3bewilz0o2o",
+          "name": "11. Спальня №2 - Ракурс 7",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewilz0o2o_1fi11bh.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewilz0o2o_1fi11bh.jpg",
+          "w": 2193,
+          "h": 3071
+        },
+        {
+          "id": "mx3bewknlnsn9",
+          "name": "11. Спальня №2 - Ракурс 8",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewknlnsn9_dz2jeq.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewknlnsn9_dz2jeq.jpg",
+          "w": 2523,
+          "h": 3071
+        },
+        {
+          "id": "mx3bewn0vwond",
+          "name": "11. Спальня №2 - Ракурс 9",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewn0vwond_1h2b0bb.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewn0vwond_1h2b0bb.jpg",
+          "w": 2808,
+          "h": 3071
+        },
+        {
+          "id": "mx3bewph2zo99",
+          "name": "11. Спальня №2 - Ракурс 10",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewph2zo99_3xdmi5.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewph2zo99_3xdmi5.jpg",
+          "w": 3071,
+          "h": 2321
+        },
+        {
+          "id": "mx3bewrl73j3g",
+          "name": "11. Спальня №2 - Ракурс 11",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bewrl73j3g_15mjflo.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bewrl73j3g_15mjflo.jpg",
+          "w": 3071,
+          "h": 2392
+        },
+        {
+          "id": "mx3bexxz1stxl",
+          "name": "11. Спальня №2 - Ракурс 12",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bexxz1stxl_ebulz7.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bexxz1stxl_ebulz7.jpg",
+          "w": 2945,
+          "h": 3071
+        },
+        {
+          "id": "mx3bey1p4piae",
+          "name": "11. Спальня №2 - Ракурс 13",
+          "file": "viewpoints/g_mx0ny9wm91k10/v_mx3bey1p4piae_1c0zrrc.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9wm91k10/v_mx3bey1p4piae_1c0zrrc.jpg",
+          "w": 2713,
+          "h": 3071
+        }
+      ]
+    },
+    {
+      "id": "mx0ny9ou46wjq",
+      "name": "12. Спальня №3",
+      "code": "12",
+      "rawName": "Спальня №3",
+      "area": "26,84",
+      "sceneIds": [
+        "mx3bf86vm6ljo",
+        "mx3bf9atvyqyr",
+        "mx3bf9gtiojwv"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx3bfce3yfl59",
+          "name": "12. Спальня №3 - Ракурс 1",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfce3yfl59_1ry5fn4.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfce3yfl59_1ry5fn4.jpg",
+          "w": 3071,
+          "h": 2215
+        },
+        {
+          "id": "mx3bfcj0n1vnl",
+          "name": "12. Спальня №3 - Ракурс 2",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcj0n1vnl_6p877r.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcj0n1vnl_6p877r.jpg",
+          "w": 3071,
+          "h": 2573
+        },
+        {
+          "id": "mx3bfco0u3ik1",
+          "name": "12. Спальня №3 - Ракурс 3",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfco0u3ik1_hk7ue6.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfco0u3ik1_hk7ue6.jpg",
+          "w": 2641,
+          "h": 3071
+        },
+        {
+          "id": "mx3bfclt93v69",
+          "name": "12. Спальня №3 - Ракурс 4",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfclt93v69_4a6ogb.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfclt93v69_4a6ogb.jpg",
+          "w": 3071,
+          "h": 2750
+        },
+        {
+          "id": "mx3bfcuy6q9l4",
+          "name": "12. Спальня №3 - Ракурс 5",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcuy6q9l4_1fcddo9.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcuy6q9l4_1fcddo9.jpg",
+          "w": 3071,
+          "h": 2304
+        },
+        {
+          "id": "mx3bfcgsy9v7h",
+          "name": "12. Спальня №3 - Ракурс 6",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcgsy9v7h_14onbzh.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcgsy9v7h_14onbzh.jpg",
+          "w": 2909,
+          "h": 3071
+        },
+        {
+          "id": "mx3bfcr0c9g2t",
+          "name": "12. Спальня №3 - Ракурс 7",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcr0c9g2t_35lnc3.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcr0c9g2t_35lnc3.jpg",
+          "w": 3071,
+          "h": 2934
+        },
+        {
+          "id": "mx3bfct0jsum0",
+          "name": "12. Спальня №3 - Ракурс 8",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfct0jsum0_11siesf.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfct0jsum0_11siesf.jpg",
+          "w": 3071,
+          "h": 2304
+        },
+        {
+          "id": "mx3bfcwwzeka4",
+          "name": "12. Спальня №3 - Ракурс 9",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcwwzeka4_nlru3m.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcwwzeka4_nlru3m.jpg",
+          "w": 3071,
+          "h": 2104
+        },
+        {
+          "id": "mx3bfcyxa8u4v",
+          "name": "12. Спальня №3 - Ракурс 10",
+          "file": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcyxa8u4v_11i97w.jpg",
+          "thumbnail": "viewpoints/g_mx0ny9ou46wjq/v_mx3bfcyxa8u4v_11i97w.jpg",
+          "w": 3071,
+          "h": 2304
+        }
+      ]
+    },
+    {
+      "id": "mx0ojv5of0j8z",
+      "name": "13. Санузел №3",
+      "code": "13",
+      "rawName": "Санузел №3",
+      "area": "9,03",
+      "sceneIds": [
+        "mx3bfimk6oy9b",
+        "mx3bfirrw1zmb",
+        "mx3bfiyhlp7ue"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mx3bfm42c0ixo",
+          "name": "13. Санузел №3 - Ракурс 1",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfm42c0ixo_tf34pc.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfm42c0ixo_tf34pc.jpg",
+          "w": 3000,
+          "h": 3686
+        },
+        {
+          "id": "mx3bfm6qqtg5p",
+          "name": "13. Санузел №3 - Ракурс 2",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfm6qqtg5p_11j4z7c.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfm6qqtg5p_11j4z7c.jpg",
+          "w": 3000,
+          "h": 1940
+        },
+        {
+          "id": "mx3bfmanil1q9",
+          "name": "13. Санузел №3 - Ракурс 3",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmanil1q9_13iobkt.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmanil1q9_13iobkt.jpg",
+          "w": 3000,
+          "h": 3701
+        },
+        {
+          "id": "mx3bfmg1braz8",
+          "name": "13. Санузел №3 - Ракурс 4",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmg1braz8_1cdebnz.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmg1braz8_1cdebnz.jpg",
+          "w": 3000,
+          "h": 3700
+        },
+        {
+          "id": "mx3bfmjq2epj3",
+          "name": "13. Санузел №3 - Ракурс 5",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmjq2epj3_o1t53c.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmjq2epj3_o1t53c.jpg",
+          "w": 3000,
+          "h": 2599
+        },
+        {
+          "id": "mx3bfmpi4jsbw",
+          "name": "13. Санузел №3 - Ракурс 6",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmpi4jsbw_1f3dhwe.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmpi4jsbw_1f3dhwe.jpg",
+          "w": 3000,
+          "h": 3388
+        },
+        {
+          "id": "mx3bfmuwyjxxg",
+          "name": "13. Санузел №3 - Ракурс 7",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmuwyjxxg_dlm5gw.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmuwyjxxg_dlm5gw.jpg",
+          "w": 2166,
+          "h": 4125
+        },
+        {
+          "id": "mx3bfmzna5jw9",
+          "name": "13. Санузел №3 - Ракурс 8",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmzna5jw9_1scl2cl.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfmzna5jw9_1scl2cl.jpg",
+          "w": 3000,
+          "h": 4125
+        },
+        {
+          "id": "mx3bfn5cfuurz",
+          "name": "13. Санузел №3 - Ракурс 9",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfn5cfuurz_kn1i8l.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfn5cfuurz_kn1i8l.jpg",
+          "w": 3000,
+          "h": 4125
+        },
+        {
+          "id": "mx3bfnnrv4h5e",
+          "name": "13. Санузел №3 - Ракурс 10",
+          "file": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfnnrv4h5e_nxnb3i.jpg",
+          "thumbnail": "viewpoints/g_mx0ojv5of0j8z/v_mx3bfnnrv4h5e_nxnb3i.jpg",
+          "w": 3000,
+          "h": 4125
+        }
+      ]
+    },
+    {
+      "id": "mx0vtoh6rf9zr",
+      "name": "16. Терраса",
+      "code": "16",
+      "rawName": "Терраса",
+      "area": "42,09",
+      "sceneIds": [
+        "mx0vtp5om1z9x"
+      ],
+      "floor": "xmx0ndvh2",
+      "viewpoints": [
+        {
+          "id": "mxb0mp8jjmzjj",
+          "name": "16. Терраса - Ракурс 1",
+          "file": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8jjmzjj_ublh4f.jpg",
+          "thumbnail": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8jjmzjj_ublh4f.jpg",
+          "w": 2800,
+          "h": 2268
+        },
+        {
+          "id": "mxb0mp8kc3d9f",
+          "name": "16. Терраса - Ракурс 2",
+          "file": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8kc3d9f_1wbymvf.jpg",
+          "thumbnail": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8kc3d9f_1wbymvf.jpg",
+          "w": 2724,
+          "h": 2241
+        },
+        {
+          "id": "mxb0mp8kf0gkq",
+          "name": "16. Терраса - Ракурс 3",
+          "file": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8kf0gkq_1hbma69.jpg",
+          "thumbnail": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8kf0gkq_1hbma69.jpg",
+          "w": 2648,
+          "h": 2192
+        },
+        {
+          "id": "mxb0mp8leuxu0",
+          "name": "16. Терраса - Ракурс 4",
+          "file": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8leuxu0_1y3zahq.jpg",
+          "thumbnail": "viewpoints/g_mx0vtoh6rf9zr/v_mxb0mp8leuxu0_1y3zahq.jpg",
+          "w": 2800,
+          "h": 2492
+        }
+      ]
+    }
+  ],
+  "floors": [
+    {
+      "id": "xmx0ndvh2",
+      "label": "1 этаж",
+      "area": "339,94"
+    }
+  ]
+}
