@@ -1,9 +1,13 @@
 {
   "name": "Бетал и Наташа",
   "tourArea": "339,94",
-  "pubNote": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2. GitHub по умолчанию",
-  "pubUpdatedAt": 1796533599397,
+  "pubNote": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2. GitHub по умолчанию. 1",
+  "pubUpdatedAt": 1796627850699,
   "pubHistory": [
+    {
+      "at": 1796627850699,
+      "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2. GitHub по умолчанию. 1"
+    },
     {
       "at": 1796533599397,
       "note": "Тестовое поле с корректировками. Обновленный список комментариев. Github deployment. SSL Сертификат. Netlify Deployment. SSS Сертификат 2. GitHub по умолчанию"
@@ -125,20 +129,20 @@
       "viewpoints": []
     },
     {
-      "id": "mx1wp0n4py77s",
+      "id": "mx1wp0lohwktm",
       "name": "5-1",
       "label": "1",
-      "file": "images/s_mx1wp0n4py77s_sse9ue.jpg",
-      "thumbnail": "thumbnails/s_mx1wp0n4py77s_1jmmen3_thumb.jpg",
+      "file": "images/s_mx1wp0lohwktm_usy0bp.jpg",
+      "thumbnail": "thumbnails/s_mx1wp0lohwktm_kpv0au_thumb.jpg",
       "groupId": "mx0ndvhsqrm2y",
       "viewpoints": []
     },
     {
-      "id": "mx1wp0lohwktm",
+      "id": "mx1wp0n4py77s",
       "name": "5-2",
       "label": "2",
-      "file": "images/s_mx1wp0lohwktm_usy0bp.jpg",
-      "thumbnail": "thumbnails/s_mx1wp0lohwktm_kpv0au_thumb.jpg",
+      "file": "images/s_mx1wp0n4py77s_sse9ue.jpg",
+      "thumbnail": "thumbnails/s_mx1wp0n4py77s_1jmmen3_thumb.jpg",
       "groupId": "mx0ndvhsqrm2y",
       "viewpoints": []
     },
@@ -639,8 +643,8 @@
       "rawName": "Кухня",
       "area": "42,43",
       "sceneIds": [
-        "mx1wp0n4py77s",
         "mx1wp0lohwktm",
+        "mx1wp0n4py77s",
         "mx1wp0lnyjnhc"
       ],
       "floor": "xmx0ndvh2",
